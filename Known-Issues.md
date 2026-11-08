@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/Combat-Punchy/wiki) · [Project](https://github.com/Mikaaah/Combat-Punchy) · [Get help](https://github.com/Mikaaah/Combat-Punchy/issues)
+
 # Known issues
 
 ## Punchy! Moves facial rendering
@@ -21,4 +23,4 @@ Punchy! Moves face features can render incorrectly during Epic Fight combat. A f
 
 These checks describe settings and expected behavior; they are not confirmed fixes for the facial-rendering issue.
 
-[Report a bug](https://github.com/Mikaaah/Combat-Punchy/issues/new?template=bug_report.yml) · [Configuration](Configuration) · [Wiki home](Home)
+[Report a bug](https://github.com/Mikaaah/Combat-Punchy/issues/new?template=bug_report.yml) · [Configuration](https://github.com/Mikaaah/Combat-Punchy/wiki/Configuration) · [Wiki home](https://github.com/Mikaaah/Combat-Punchy/wiki/Home)

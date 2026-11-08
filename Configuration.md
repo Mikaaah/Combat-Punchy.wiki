@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/Combat-Punchy/wiki) · [Project](https://github.com/Mikaaah/Combat-Punchy) · [Get help](https://github.com/Mikaaah/Combat-Punchy/issues)
+
 # Configuration
 
 Settings are stored in `config/combatpunchy-client.toml`. They are client preferences. Restart the game after editing the file.
@@ -36,4 +38,4 @@ Attacks, active combat animations/skills, guarding and receiving hits refresh th
 
 The timing switches and integration switches are independent; the master switch overrides all of them. Changes do not bypass Epic Fight's server mode-switching rule.
 
-[Default config](https://github.com/Mikaaah/Combat-Punchy/blob/main/config/combatpunchy-client.toml) · [Wiki home](Home)
+[Default config](https://github.com/Mikaaah/Combat-Punchy/blob/main/config/combatpunchy-client.toml) · [Wiki home](https://github.com/Mikaaah/Combat-Punchy/wiki/Home)

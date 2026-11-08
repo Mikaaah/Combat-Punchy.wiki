@@ -1,3 +1,5 @@
+[← Guide home](https://github.com/Mikaaah/Combat-Punchy/wiki) · [Project](https://github.com/Mikaaah/Combat-Punchy) · [Get help](https://github.com/Mikaaah/Combat-Punchy/issues)
+
 # Automatic combat
 
 ## Enter combat by attacking
@@ -24,4 +26,4 @@ Set `auto_exit_on_timeout = false` or `combat_timeout_seconds = 0` to disable in
 
 Automatic mode changes respect Epic Fight's server rule for switching player modes. Combat Punchy does not override a server that disallows switching.
 
-[Configuration](Configuration) · [Weapon support](Weapon-Support) · [Wiki home](Home)
+[Configuration](https://github.com/Mikaaah/Combat-Punchy/wiki/Configuration) · [Weapon support](https://github.com/Mikaaah/Combat-Punchy/wiki/Weapon-Support) · [Wiki home](https://github.com/Mikaaah/Combat-Punchy/wiki/Home)
